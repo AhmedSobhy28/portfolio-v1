@@ -7,7 +7,9 @@ The site is one static page, with no framework and no build step:
 - `index.html`, `style.css`, `main.js`
 - `fonts/` two self-hosted woff2 files
 - `thumbs/` project thumbnails, the portrait and the 1200x630 social preview image
-- `Ahmed_Sobhy_CV.pdf` the current CV. Its path is printed on the CV itself, so it has to keep resolving at `/Ahmed_Sobhy_CV.pdf`.
+- `Ahmed_Sobhy_CV.pdf` the current CV. Its path is printed on the CV itself, so it has to keep resolving at `/Ahmed_Sobhy_CV.pdf`, and it is served with `no-store` so a browser never keeps an old copy.
+
+When you replace the CV, run `bash tools/stamp-cv.sh`. It puts `?v=<first 8 characters of the file's sha256>` on every CV link on the site, so a link that was already opened once cannot come back from the browser cache with the old file.
 
 `contact.html` is the contact page in the same design; its styles are in `contact.css` and its script in `contact-form.js`, which sends the message through Web3Forms. `404.html` is the not-found page.
 
