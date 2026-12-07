@@ -1,144 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Sobhy | Contact</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="author" content="Ahmed Sobhy">
 
-    <link rel="icon" href="/logo.png" type="image/png">
-    
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/contact.css">
+  <title>Contact | Ahmed Sobhy</title>
+  <meta name="description" content="Contact Ahmed Sobhy, full-stack web developer and IT student in Alexandria, Egypt. Send a message, email or WhatsApp, and get a reply within a day.">
+  <link rel="canonical" href="https://ahmedsobhy.vercel.app/contact.html">
 
-    <style>
-        /* Makes the profile photo fill the existing circular avatar frame
-           instead of the old placeholder icon. */
-        .contact-avatar-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 50%;
-        }
-    </style>
+  <link rel="icon" href="thumbs/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
 </head>
 <body>
-    <div class="ambient-glow"></div>
-    <div class="cyber-wave-container">
-        <svg class="cyber-wave-svg" viewBox="0 0 100 1000" preserveAspectRatio="none">
-            <path d="M50,0 Q90,50 50,100 T50,200 Q90,250 50,300 T50,400 Q90,450 50,500 T50,600 Q90,650 50,700 T50,800 Q90,850 50,900 T50,1000" fill="none" stroke="var(--accent-cyan)" stroke-width="1.5" />
-        </svg>
-    </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="cyber-nav">
-        <div class="nav-logo gen-ct-2">AHMED SOBHY <span class="gen-ct-3">// CONTACT</span></div>
-        
-        <div class="nav-links">
-            <a href="index.html">00. Root</a>
-            <a href="dashboard.html">01. Dashboard</a>
-            <a href="contact.html" class="active gen-ct-4">02. Contact</a>
-        </div>
+  <div class="backdrop" aria-hidden="true">
+    <i class="orb orb-one"></i>
+    <i class="orb orb-two"></i>
+    <i class="orb orb-three"></i>
+    <i class="backdrop-grid"></i>
+  </div>
 
-        <div class="mobile-menu-toggle">
-            <i class="fa-solid fa-bars"></i>
-        </div>
+  <header class="site-header" id="nav">
+    <a class="brand" href="/">
+      <img src="thumbs/logo.svg" alt="" width="32" height="27">
+      <span>ahmed.sobhy</span>
+    </a>
+
+    <nav class="nav-links" id="menu" aria-label="Main">
+      <a href="/#about"><span class="nav-num">01</span>About</a>
+      <a href="/#projects"><span class="nav-num">02</span>Projects</a>
+      <a href="/#stack"><span class="nav-num">03</span>Stack</a>
+      <a href="/#credentials"><span class="nav-num">04</span>Credentials</a>
+      <a href="/contact.html" class="is-active" aria-current="page"><span class="nav-num">05</span>Contact</a>
+      <a class="cv-link" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">Download CV</a>
     </nav>
 
-    <main class="contact-layout">
-        
-        <aside class="bento-panel panel-identity gen-ct-5">
-            <div class="panel-label">Contact Info</div>
-            <div class="gen-ct-7">
-                <div class="gen-ct-8">
-                    <img src="profile.png" alt="Ahmed Sobhy" class="gen-ct-9 contact-avatar-img">
-                </div>
-                <h2 class="gen-ct-10">Ahmed Sobhy</h2>
-                <div class="gen-ct-11">Full-Stack Web Developer</div>
+    <a class="button small accent" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">CV</a>
 
-                <!-- 🌟 شبكة الأزرار الجديدة -->
-                <div class="gen-ct-15">
-                    
-                    <!-- 🌟 العنوان المضاف -->
-                    <div class="gen-ct-16">
-                        <span class="gen-ct-17">></span> FIND ME ONLINE
-                    </div>
+    <button class="menu-toggle" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
 
-                    <a href="https://github.com/AhmedSobhy28" target="_blank" class="social-list-btn" title="GitHub">
-                        <i class="fa-brands fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ahmed-sobhy-mohamed-150643279/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bs6wRe%2BDoQ2WMrE2DXJuPYg%3D%3D" target="_blank" class="social-list-btn" title="LinkedIn">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://wa.me/+201099886353" target="_blank" class="social-list-btn" title="WhatsApp">
-                        <i class="fa-brands fa-whatsapp"></i>
-                        <span>WhatsApp</span>
-                    </a>
-                    <a href="mailto:ah.sobhy07@gmail.com" class="social-list-btn" title="Email">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>Email</span>
-                    </a>
-                    <a href="https://www.facebook.com/share/198j52JkKv/" target="_blank" class="social-list-btn" title="Facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                        <span>Facebook</span>
-                    </a>
-                    <a href="https://www.instagram.com/ahmed.sobhy._?igsh=djVkcGoxcWpmZGtz" target="_blank" class="social-list-btn" title="Instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                        <span>Instagram</span>
-                    </a>
-                </div>
+  <main id="main">
+    <section class="section contact-page" id="contact">
+      <p class="eyebrow">05 / Contact</p>
+      <h1 class="section-title">Tell me what you are building.</h1>
+      <p class="lead page-lead">A secure backend, a fast front end, a network that has to hold up, or a second pair of eyes on what a site gives away. Write it here, or use the email and WhatsApp on the right. I answer in Arabic or English.</p>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="card form-card" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Who is writing" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+          </div>
+
+          <div class="field">
+            <label for="message">What do you need</label>
+            <textarea id="message" name="message" rows="6" placeholder="The project, the deadline if there is one, and how you want to work" required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="button primary" type="submit" id="submit-btn">Send message</button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite">Goes straight to my inbox. Nothing is stored on this site.</p>
+          </div>
+        </form>
+
+        <aside class="contact-side">
+          <a class="card side-card" href="mailto:ah.sobhy07@gmail.com">
+            <span class="side-label">Email</span>
+            <span class="side-value">ah.sobhy07@gmail.com</span>
+            <span class="side-hint">The most reliable way to reach me</span>
+          </a>
+
+          <a class="card side-card" href="https://wa.me/201099886353" target="_blank" rel="noopener">
+            <span class="side-label">WhatsApp</span>
+            <span class="side-value">+20 109 988 6353</span>
+            <span class="side-hint">Quick questions, voice notes in Arabic or English</span>
+          </a>
+
+          <div class="card side-card facts-card">
+            <div class="fact-row">
+              <span class="side-label">Based in</span>
+              <span class="side-value small">Alexandria, Egypt</span>
             </div>
-        </aside>
-
-        <section class="bento-panel panel-form gen-ct-18">
-            <div class="panel-label">Contact Form</div>
-            
-            <h1 class="contact-heading">GET IN TOUCH</h1>
-            <p class="gen-ct-19">Have a project in mind? Fill out the form below and I'll get back to you as soon as possible.</p>
-            
-            <form id="secure-form" class="cyber-form">
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" class="cyber-input" placeholder="Enter your name" required autocomplete="off">
-                </div>
-                
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" class="cyber-input" placeholder="you@example.com" required autocomplete="off">
-                </div>
-                
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message" rows="6" class="cyber-input" placeholder="Tell me about your project..." required></textarea>
-                </div>
-                
-                <button type="submit" class="cyber-btn gen-ct-20" id="submit-btn">
-                    <i class="fas fa-paper-plane"></i> Send Message
-                </button>
-                <p class="form-note" id="form-status">
-                    Sent straight to my inbox — I usually reply within 24 hours.
-                </p>
-            </form>
-        </section>
-
-        <aside class="bento-panel panel-terminal gen-ct-22">
-            <div class="panel-label">Availability</div>
-            <h3 class="gen-ct-23">Quick Info</h3>
-
-            <div class="radar-box">
-                <ul class="availability-list">
-                    <li><i class="fa-solid fa-circle-check"></i> Open for freelance & remote work</li>
-                    <li><i class="fa-solid fa-clock"></i> Usually responds within 24 hours</li>
-                    <li><i class="fa-solid fa-envelope"></i> Email or WhatsApp preferred</li>
-                    <li><i class="fa-solid fa-location-dot"></i> Based in Egypt, working with clients worldwide</li>
-                </ul>
+            <div class="fact-row">
+              <span class="side-label">Reply time</span>
+              <span class="side-value small">Usually within a day</span>
             </div>
+            <div class="fact-row">
+              <span class="side-label">Status</span>
+              <span class="side-value small available"><span class="pulse"></span>Open for freelance and full-time</span>
+            </div>
+          </div>
+
+          <a class="button side-cv" href="https://ahmedsobhy.vercel.app/Ahmed_Sobhy_CV.pdf">Download CV (PDF)</a>
         </aside>
+      </div>
+    </section>
+  </main>
 
-    </main>
+  <footer class="site-footer">
+    <span>&copy; 2026 Ahmed Sobhy</span>
+    <span>Full-Stack Web Developer, Alexandria, Egypt</span>
 
-    <script src="js/contact.js"></script>
+    <a class="whatsapp" href="https://wa.me/201099886353" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.1c1.8 1 3.8 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.8c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.2 1.2 1.3-4-.3-.4a10 10 0 0 1-1.6-5.4C5.5 9.9 10.2 5.4 16 5.4s10.5 4.5 10.5 10.1S21.8 25.8 16 25.8zm5.8-7.5c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.6c-.3-.6.3-.6.9-1.8.1-.2 0-.4 0-.5l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1.1-1.1 2.6 1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.7 2 .8 2.7.9 3.7.7.6-.1 1.9-.8 2.1-1.5s.3-1.4.2-1.5-.3-.2-.6-.4z"/>
+      </svg>
+    </a>
+
+    <button class="to-top" id="topbtn" type="button" aria-label="Back to top">&uarr;</button>
+  </footer>
+
+  <script src="contact-form.js"></script>
 </body>
 </html>

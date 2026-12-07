@@ -9,9 +9,11 @@ The site is one static page, with no framework and no build step:
 - `thumbs/` project thumbnails, the portrait and the 1200x630 social preview image
 - `Ahmed_Sobhy_CV.pdf` the current CV. Its path is printed on the CV itself, so it has to keep resolving at `/Ahmed_Sobhy_CV.pdf`.
 
-Pages from the earlier version of the site are kept so that links to them still work: `contact.html`, `backlog.html`, `dashboard.html`, and the project folders (`BugsBunny`, `Web-Security-Checker`, `Asma-Ul-Husna-Project`, `student-system`, `data-analysis`, `weather-app`, `ParmaScure`). They use `css/`, `js/`, `logo.png` and `profile.png`.
+`contact.html` is the contact page in the same design; its styles are in `contact.css` and its script in `contact-form.js`, which sends the message through Web3Forms. `404.html` is the not-found page.
 
-`vercel.json` sets the response headers: security headers, long-lived caching for fonts and thumbnails, and the `X-Robots-Tag` that keeps the site out of search engines while `robots.txt` still allows the link-preview crawlers.
+Pages from the earlier version of the site are kept so that links to them still work: `backlog.html`, `dashboard.html`, and the project folders (`BugsBunny`, `Web-Security-Checker`, `Asma-Ul-Husna-Project`, `student-system`, `data-analysis`, `weather-app`, `ParmaScure`). They use `css/`, `js/`, `logo.png` and `profile.png`, and `robots.txt` keeps them out of search results.
+
+`vercel.json` sets the response headers: security headers and long-lived caching for fonts and thumbnails. The site is meant to be found, so `robots.txt` and `sitemap.xml` let search engines in.
 
 ## Run locally
 
